@@ -7,4 +7,4 @@ nomes = [n1, n2, n3, n4]
 #lista com nomes fixos
 #nomes = ('Ana', 'Paulo', 'Carlos', 'Bia')
 #random.choice escolhe aleatóriamente
-print('O nome soretado foi {}'.format(random.choices(nomes)))
+print('O nome sorteado foi {}'.format(random.choice(nomes)))
